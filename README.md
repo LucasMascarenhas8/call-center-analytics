@@ -1,4 +1,18 @@
-\# 📊 Call Center Analytics
+## 📊 Dashboard Preview
+
+### Home Dashboard
+
+![Home Dashboard](Images/dashboard-home.png)
+
+### Phone Analysis
+
+![Phone Analysis](Images/dashboard-phone.png)
+
+### Data Model
+
+![Star Schema](Images/star-schema.png)\
+
+# 📊 Call Center Analytics
 
 
 
